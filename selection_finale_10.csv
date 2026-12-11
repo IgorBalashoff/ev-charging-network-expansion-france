@@ -1,0 +1,11 @@
+code_insee_commune,nom_commune_insee,region,nb_vehicules_rechargeables_el,evolution_absolue,score_final,rang_groupe,priorite
+78498,Poissy,Île-de-France,32110.0,29727.0,99.94779430957975,1,Renforcement de l'infrastructure IRVE
+02810,Villers-Cotterêts,Hauts-de-France,11318.0,10495.0,99.58235447663795,2,Renforcement de l'infrastructure IRVE
+2B148,Lucciana,Corse,8198.0,7572.0,99.1647089532759,3,Renforcement de l'infrastructure IRVE
+92024,Clichy,Île-de-France,9685.0,8513.0,99.1647089532759,4,Renforcement de l'infrastructure IRVE
+93051,Noisy-le-Grand,Île-de-France,16135.0,14440.0,99.03419472722527,5,Renforcement de l'infrastructure IRVE
+89348,Saint-Julien-du-Sault,Bourgogne-Franche-Comté,488.0,486.0,99.87293519695044,1,Développement potentiel IRVE
+77059,Bussy-Saint-Martin,Île-de-France,236.0,212.0,99.52350698856418,2,Développement potentiel IRVE
+01153,Échenevex,Auvergne-Rhône-Alpes,254.0,219.0,99.40173655230835,3,Développement potentiel IRVE
+31228,Gragnague,Occitanie,242.0,210.0,99.26408301567132,4,Développement potentiel IRVE
+28158,Fontenay-sur-Eure,Centre-Val de Loire,221.0,151.0,98.87229987293519,5,Développement potentiel IRVE
